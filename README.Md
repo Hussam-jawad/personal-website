@@ -44,10 +44,10 @@ Die Seite zeigt mein **persönliches Profil, meine Dienstleistungen, meine Proje
 - Kontaktbereich  
 - Dynamische Effekte und Animationen  
 
-![Screenshot1](images/deinBild1.png)  
-![Screenshot2](images/deinBild2.png)  
-![Screenshot3](images/deinBild3.png)  
-
+![Screenshot3](images/pic7.png)
+![Screenshot2](images/pic6.png)    
+![Screenshot3](images/pic8.png)
+![Screenshot1](images/pic5.png)  
 ---
 
 ## **5️⃣ Herausforderungen & Skills**
